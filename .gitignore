@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+ContentData/
+StyleData/
+ContentDataDemo/
+StyleDataDemo/
+
+*.pth
+*.pt
+*.ckpt
+
+experiment/
+.ipynb_checkpoints/
