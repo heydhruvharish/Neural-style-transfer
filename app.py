@@ -54,8 +54,8 @@ def allowed_file(filename):
 def style_transfer(content_image, style_image, encoder, decoder, alpha, device):
     # Cap the longest dimension at 512px (transforms.Resize(512) scales the shorter edge,
     # which leaves tall/wide photos huge and spikes activation memory)
-    content_image.thumbnail((512, 512), Image.Resampling.LANCZOS)
-    style_image.thumbnail((512, 512), Image.Resampling.LANCZOS)
+    content_image.thumbnail((256, 256), Image.Resampling.LANCZOS)
+    style_image.thumbnail((256, 256), Image.Resampling.LANCZOS)
 
     to_tensor = transforms.ToTensor()
     content_tensor = to_tensor(content_image).unsqueeze(0).to(device)
