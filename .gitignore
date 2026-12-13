@@ -8,10 +8,9 @@ StyleData/
 ContentDataDemo/
 StyleDataDemo/
 
-*.pth
+
 *.pt
 *.ckpt
 
-experiment/
+
 .ipynb_checkpoints/
-examples/
